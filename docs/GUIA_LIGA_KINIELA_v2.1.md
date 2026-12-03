@@ -306,7 +306,7 @@ Este Reglamento regula la organización, el desarrollo, la determinación de gan
 
 8.4. **No existe trámite de reclamo del premio.** El usuario no necesita solicitar ni reclamar nada: el premio se abona por sí solo.
 
-8.5. Liga Kiniela **no aplica descuentos, retenciones ni impuestos** sobre el premio. Las condiciones de uso o retiro del saldo acreditado son las de cada plataforma aliada.
+8.5. Las condiciones de uso o retiro del saldo acreditado son las de cada plataforma aliada.
 
 8.6. Cuando haya reparto, el monto de cada parte se calcula dividiendo el premio total entre el número de tickets ganadores, con **dos decimales**.
 
@@ -620,8 +620,6 @@ La taquilla oficial de Liga Kiniela está disponible en estas plataformas:
 **¿Cuánto tarda en llegar el premio?** No más de 24 horas después de que termine el último partido.
 
 **¿Tengo que reclamar mi premio?** No. Se abona automáticamente.
-
-**¿Me descuentan impuestos del premio?** Liga Kiniela no aplica descuentos ni retenciones. Tu plataforma tiene sus propias condiciones para el uso o retiro del saldo.
 
 **¿Puedo ver las jugadas de los demás?** Sí, en Menú > Tickets Quinielas.
 

@@ -374,7 +374,7 @@ export const REGLAS_RESUMEN: ReglaResumen[] = [
       'El premio total es fijo: lo establece la edición desde que abre la venta y no cambia por la cantidad de tickets vendidos. Se expresa en bolívares (Bs).',
       'Se abona automáticamente en el balance de la plataforma aliada donde jugaste el ticket ganador, en no más de 24 horas desde que termina el último partido realmente jugado.',
       'No existe trámite de reclamo: el premio se abona por sí solo.',
-      'Liga Kiniela no aplica descuentos, retenciones ni impuestos. El uso o retiro del saldo se rige por la plataforma aliada.',
+      'El uso o retiro del saldo se rige por la plataforma aliada.',
       'Con reparto, cada parte = premio total entre el número de tickets ganadores, con dos decimales.',
     ],
     enPalabrasSimples:
@@ -723,11 +723,6 @@ export const FAQ: PreguntaFrecuente[] = [
   { pregunta: '¿Dónde recibo el premio?', respuesta: 'En tu saldo de la plataforma aliada donde jugaste.' },
   { pregunta: '¿Cuánto tarda en llegar el premio?', respuesta: 'No más de 24 horas después de que termine el último partido que se jugó.' },
   { pregunta: '¿Tengo que reclamar mi premio?', respuesta: 'No. Se abona automáticamente.' },
-  {
-    pregunta: '¿Me descuentan impuestos del premio?',
-    respuesta:
-      'Liga Kiniela no aplica descuentos ni retenciones. Tu plataforma tiene sus propias condiciones para el uso o retiro del saldo.',
-  },
   { pregunta: '¿Puedo ver las jugadas de los demás?', respuesta: 'Sí, en Menú > Tickets Quinielas.' },
   { pregunta: '¿Dónde veo los resultados?', respuesta: 'En Menú > Resultados.' },
   { pregunta: '¿Dónde veo a los ganadores?', respuesta: 'En Menú > Campeones.' },

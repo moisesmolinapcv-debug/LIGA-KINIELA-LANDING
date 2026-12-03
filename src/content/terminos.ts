@@ -135,7 +135,7 @@ export const REGLAMENTO: ArticuloGuia[] = [
       '8.2. El premio se expresa en bolívares (Bs).',
       '8.3. Pago automático. El premio se abona automáticamente en el balance del usuario de la plataforma aliada donde jugó el ticket ganador, en un plazo no mayor de veinticuatro (24) horas contadas desde que termina el último partido realmente jugado de la edición.',
       '8.4. No existe trámite de reclamo del premio. El usuario no necesita solicitar ni reclamar nada: el premio se abona por sí solo.',
-      '8.5. Liga Kiniela no aplica descuentos, retenciones ni impuestos sobre el premio. Las condiciones de uso o retiro del saldo acreditado son las de cada plataforma aliada.',
+      '8.5. Las condiciones de uso o retiro del saldo acreditado son las de cada plataforma aliada.',
       '8.6. Cuando haya reparto, el monto de cada parte se calcula dividiendo el premio total entre el número de tickets ganadores, con dos decimales.',
     ],
     enPalabrasSimples:
