@@ -3,7 +3,7 @@
 
 export const MOTIVOS = [
   { value: 'consulta', label: 'Consulta general' },
-  { value: 'error', label: 'Reportar un error' },
+  { value: 'soporte', label: 'Atención y soporte' },
   { value: 'comercial', label: 'Aliados y comercial' },
   { value: 'otro', label: 'Otro' },
 ] as const;

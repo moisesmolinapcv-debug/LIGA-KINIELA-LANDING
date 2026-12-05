@@ -7,14 +7,14 @@ export const CONTACTO = {
   web: 'ligakiniela.com',
   webUrl: 'https://ligakiniela.com',
   /** Art. 24.2 */
-  nota: 'Estos canales son para consultas y para avisar de errores. No existe trámite de reclamo de premios, porque el premio se abona automáticamente.',
+  nota: 'Canales oficiales de atención al usuario para dudas y consultas sobre Liga Kiniela.',
 } as const;
 
 /** Textos de la sección "Contacto" (formulario). Decisiones Q17 a Q21. */
 export const FORMULARIO_CONTACTO = {
   badge: 'Ventanilla de atención',
   titulo: 'Contacto',
-  subtitulo: 'Escríbenos tu consulta o avísanos de un error. Te respondemos al correo que nos dejes.',
+  subtitulo: '¿Tienes alguna duda? Déjanos tu consulta y te respondemos al correo que nos indiques.',
   canalesTitulo: 'Otros canales',
   campos: {
     nombre: 'Nombre',

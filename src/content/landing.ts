@@ -32,7 +32,7 @@ export const PIZARRA_PASOS = [
     numero: 3,
     titulo: 'Gana el máximo',
     texto:
-      'Se lleva el premio quien tenga más aciertos; si hay empate, se reparte en partes iguales. Tu premio llega solo a tu saldo, en no más de 24 h.',
+      'Se lleva el premio quien tenga más aciertos; si hay empate, se reparte en partes iguales. Pago inmediato al saldo de tu plataforma aliada.',
   },
 ] as const;
 
@@ -81,7 +81,7 @@ const CATEGORIA_POR_PREGUNTA: Record<string, FaqCategoriaId> = {
   'Tengo dos tickets con el máximo. ¿Cobro doble?': 'premios',
   '¿Y si nadie llega a 7 aciertos?': 'premios',
   '¿Dónde recibo el premio?': 'premios',
-  '¿Cuánto tarda en llegar el premio?': 'premios',
+  '¿Cuándo recibo el premio?': 'premios',
   '¿Tengo que reclamar mi premio?': 'premios',
   '¿Cuenta la prórroga o los penales?': 'reglas',
   '¿Qué pasa si se suspende un partido?': 'reglas',

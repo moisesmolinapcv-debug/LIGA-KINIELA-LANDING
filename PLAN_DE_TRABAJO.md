@@ -102,7 +102,7 @@ Fuente única: **GUÍA LIGA KINIELA v2.0**. Reescritura obligatoria de lo que ho
 |---|---|
 | "10 de 10 gana el Pozo Mayor" | Gana el **máximo de aciertos, mínimo 7**; empates en el máximo reparten en partes iguales (Art. 7) |
 | Partido suspendido = "acierto automático" | Se **anula**. 1 o 2 suspendidos: el mínimo baja 1 o 2. 3 o más: se cancela y se devuelve el dinero (Art. 9) |
-| Pago por Pago Móvil / transferencia | **Abono automático** en el saldo de la plataforma en **≤ 24 h**, sin reclamo (Art. 8) |
+| Pago por Pago Móvil / transferencia | **Pago inmediato** al saldo de su plataforma aliada, automático y sin reclamo (Art. 8) |
 | Paso "Cobra" | "Tu premio llega solo". No hay trámite |
 | "1 - X - 2" | **Local / E / Visitante**, como en la taquilla real |
 | Sin datos de hora | Todo en **hora de Venezuela (UTC-4)** |
@@ -175,7 +175,7 @@ Un **Agente Master/Validador** (yo, como director) tiene la última palabra. Nin
 |---|---|---|
 | Q1 | Se añade a la guía la regla: partido **reprogramado con más de 1 día = anulado**. En la web se muestra como regla complementaria hasta que salga la guía v2.1 | M4 (contenido) |
 | Q2 | La web **no promete plazo de devolución**: solo dice que el dinero se devuelve en el saldo de la plataforma | M4 |
-| Q3 | Las 24 h del premio cuentan desde que termina el último partido **realmente jugado** | M4 |
+| Q3 | Pago inmediato al saldo de su plataforma aliada al concluir el último partido **realmente jugado**, sin plazo específico | M4 |
 | Q4 | Resultado corregido tras el pago: **no se menciona**; se resuelve caso a caso (Art. 11) | M4 |
 | Q5 | La calculadora usa **solo los escenarios A, B, C y E** del Anexo C (sin D) | M3 |
 | Q6 | Rótulo principal: **"Premio total"** | M3 |

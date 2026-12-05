@@ -191,7 +191,7 @@ Además, en el Menú encuentras el botón **Síguenos en Instagram** (@LigaKinie
 2. Se cuentan los aciertos de cada ticket.
 3. Se identifica el **máximo de aciertos** (debe ser 7 o más).
 4. Se reparte el premio entre los tickets con ese máximo.
-5. El premio se **abona automáticamente** en tu saldo de la plataforma, **en no más de 24 horas** después de que termine el último partido. **No tienes que pedirlo ni reclamarlo.**
+5. El premio cuenta con **pago inmediato al saldo de tu plataforma aliada** de forma automática al finalizar el último partido. **No tienes que pedirlo ni reclamarlo.**
 
 ## 2.9 Errores frecuentes de quien juega por primera vez
 
@@ -302,7 +302,7 @@ Este Reglamento regula la organización, el desarrollo, la determinación de gan
 
 8.2. El premio se expresa en **bolívares (Bs)**.
 
-8.3. **Pago automático.** El premio se **abona automáticamente en el balance del usuario** de la plataforma aliada donde jugó el ticket ganador, **en un plazo no mayor de veinticuatro (24) horas** contadas desde la finalización del último partido de la edición.
+8.3. **Pago inmediato.** El premio se abona automáticamente en el saldo de la plataforma aliada donde el usuario jugó el ticket ganador, al concluir el último partido de la edición.
 
 8.4. **No existe trámite de reclamo del premio.** El usuario no necesita solicitar ni reclamar nada: el premio se abona por sí solo.
 
@@ -310,7 +310,7 @@ Este Reglamento regula la organización, el desarrollo, la determinación de gan
 
 8.6. Cuando haya reparto, el monto de cada parte se calcula dividiendo el premio total entre el número de tickets ganadores, con **dos decimales**.
 
-> **EN PALABRAS SIMPLES:** El premio es un monto fijo que se anuncia desde el principio. Si ganas, el dinero aparece solo en tu saldo en menos de 24 horas después de que termine el último partido.
+> **EN PALABRAS SIMPLES:** El premio es un monto fijo que se anuncia desde el principio. Si ganas, recibes un **pago inmediato al saldo de tu plataforma aliada** al terminar el último partido.
 
 ## Artículo 9. Partidos suspendidos
 
@@ -451,13 +451,13 @@ Este Reglamento regula la organización, el desarrollo, la determinación de gan
 
 ## Artículo 24. Contacto
 
-24.1. Las consultas y el aviso de errores se atienden por estos canales:
+24.1. Las consultas y solicitudes de atención se reciben por estos canales:
 
 - **Correo:** aasolucionesdigitales@gmail.com
 - **Instagram:** @LigaKiniela
 - **Web:** ligakiniela.com
 
-24.2. Estos canales son para consultas y para avisar de errores. **No existe trámite de reclamo de premios**, porque el premio se abona automáticamente (Artículo 8).
+24.2. Estos canales están destinados a brindar orientación, responder dudas y canalizar la atención al usuario.
 
 ## Artículo 25. Ley aplicable y tribunales
 
@@ -614,7 +614,7 @@ La taquilla oficial de Liga Kiniela está disponible en estas plataformas:
 
 **¿Dónde recibo el premio?** En tu saldo de la plataforma aliada donde jugaste.
 
-**¿Cuánto tarda en llegar el premio?** No más de 24 horas después de que termine el último partido.
+**¿Cuándo recibo el premio?** Pago inmediato al saldo de tu plataforma aliada al finalizar el último partido.
 
 **¿Tengo que reclamar mi premio?** No. Se abona automáticamente.
 
@@ -649,7 +649,7 @@ La taquilla oficial de Liga Kiniela está disponible en estas plataformas:
 | Cambios al ticket | No se permiten |
 | 1 o 2 partidos suspendidos | Se anulan; el mínimo baja 1 o 2 |
 | 3 o más partidos suspendidos | Se cancela la edición y se devuelve el dinero |
-| Pago del premio | Automático, en no más de 24 horas, en el saldo de la plataforma |
+| Pago del premio | Pago inmediato y automático al saldo de su plataforma aliada |
 | Reclamos de premio | No existen; el pago es automático |
 | Edad mínima | 18 años |
 | Contacto | aasolucionesdigitales@gmail.com y @LigaKiniela |

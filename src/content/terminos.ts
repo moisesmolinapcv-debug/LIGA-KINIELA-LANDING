@@ -133,13 +133,13 @@ export const REGLAMENTO: ArticuloGuia[] = [
     parrafos: [
       '8.1. El premio total de cada edición es fijo. Lo establece la edición desde su apertura a la venta y se publica en la taquilla como "Premio total" o "Acumulado". Varía entre ediciones y no cambia por la cantidad de tickets vendidos.',
       '8.2. El premio se expresa en bolívares (Bs).',
-      '8.3. Pago automático. El premio se abona automáticamente en el balance del usuario de la plataforma aliada donde jugó el ticket ganador, en un plazo no mayor de veinticuatro (24) horas contadas desde que termina el último partido realmente jugado de la edición.',
+      '8.3. Pago inmediato. El premio se abona automáticamente en el saldo de la plataforma aliada donde el usuario jugó el ticket ganador, al concluir el último partido realmente jugado de la edición.',
       '8.4. No existe trámite de reclamo del premio. El usuario no necesita solicitar ni reclamar nada: el premio se abona por sí solo.',
       '8.5. Las condiciones de uso o retiro del saldo acreditado son las de cada plataforma aliada.',
       '8.6. Cuando haya reparto, el monto de cada parte se calcula dividiendo el premio total entre el número de tickets ganadores, con dos decimales.',
     ],
     enPalabrasSimples:
-      'El premio es un monto fijo que se anuncia desde el principio. Si ganas, el dinero aparece solo en tu saldo en no más de 24 horas después de que termine el último partido que se jugó.',
+      'El premio es un monto fijo que se anuncia desde el principio. Si ganas, recibes un pago inmediato al saldo de tu plataforma aliada al finalizar el último partido.',
   },
   {
     articulo: 9,
@@ -307,12 +307,12 @@ export const TERMINOS: ArticuloGuia[] = [
     articulo: 24,
     titulo: 'Contacto',
     parrafos: [
-      '24.1. Las consultas y el aviso de errores se atienden por estos canales:',
+      '24.1. Las consultas y solicitudes de atención se reciben por estos canales:',
       'Correo: contacto@ligakiniela.com.ve',
       'Formulario de contacto: en la sección Contacto de ligakiniela.com',
       'Instagram: @LigaKiniela',
       'Web: ligakiniela.com',
-      '24.2. Estos canales son para consultas y para avisar de errores. No existe trámite de reclamo de premios, porque el premio se abona automáticamente (Artículo 8).',
+      '24.2. Estos canales están destinados a brindar orientación, responder dudas y canalizar la atención al usuario.',
     ],
   },
   {

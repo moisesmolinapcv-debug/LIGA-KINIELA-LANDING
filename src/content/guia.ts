@@ -263,7 +263,7 @@ export const AL_TERMINAR: string[] = [
   'Se cuentan los aciertos de cada ticket.',
   'Se identifica el máximo de aciertos (debe ser 7 o más).',
   'Se reparte el premio entre los tickets con ese máximo.',
-  'El premio se abona automáticamente en tu saldo de la plataforma, en no más de 24 horas después de que termina el último partido que se jugó. No tienes que pedirlo ni reclamarlo.',
+  'Pago inmediato al saldo de tu plataforma aliada al finalizar el último partido que se jugó. No tienes que pedirlo ni reclamarlo.',
 ];
 
 /** Errores frecuentes de quien juega por primera vez (sección 2.9). */
@@ -372,13 +372,13 @@ export const REGLAS_RESUMEN: ReglaResumen[] = [
     titulo: 'Premio',
     resumen: [
       'El premio total es fijo: lo establece la edición desde que abre la venta y no cambia por la cantidad de tickets vendidos. Se expresa en bolívares (Bs).',
-      'Se abona automáticamente en el balance de la plataforma aliada donde jugaste el ticket ganador, en no más de 24 horas desde que termina el último partido realmente jugado.',
+      'Pago inmediato al saldo de la plataforma aliada donde jugaste el ticket ganador, al concluir el último partido realmente jugado.',
       'No existe trámite de reclamo: el premio se abona por sí solo.',
       'El uso o retiro del saldo se rige por la plataforma aliada.',
       'Con reparto, cada parte = premio total entre el número de tickets ganadores, con dos decimales.',
     ],
     enPalabrasSimples:
-      'El premio es un monto fijo que se anuncia desde el principio. Si ganas, el dinero aparece solo en tu saldo en no más de 24 horas después de que termine el último partido que se jugó.',
+      'El premio es un monto fijo que se anuncia desde el principio. Si ganas, recibes un pago inmediato al saldo de tu plataforma aliada al finalizar el último partido.',
   },
   {
     articulo: 9,
@@ -721,7 +721,7 @@ export const FAQ: PreguntaFrecuente[] = [
   { pregunta: '¿Qué pasa si se suspende un partido?', respuesta: 'Se anula y el mínimo baja en 1. Si son 2, baja en 2. También se anula un partido reprogramado con más de 1 día de diferencia (regla complementaria de la edición).' },
   { pregunta: '¿Y si se suspenden 3 o más?', respuesta: 'Se cancela toda la Kiniela y se te devuelve el dinero de tus tickets.' },
   { pregunta: '¿Dónde recibo el premio?', respuesta: 'En tu saldo de la plataforma aliada donde jugaste.' },
-  { pregunta: '¿Cuánto tarda en llegar el premio?', respuesta: 'No más de 24 horas después de que termine el último partido que se jugó.' },
+  { pregunta: '¿Cuándo recibo el premio?', respuesta: 'Pago inmediato al saldo de tu plataforma aliada al finalizar el último partido que se jugó.' },
   { pregunta: '¿Tengo que reclamar mi premio?', respuesta: 'No. Se abona automáticamente.' },
   { pregunta: '¿Puedo ver las jugadas de los demás?', respuesta: 'Sí, en Menú > Tickets Quinielas.' },
   { pregunta: '¿Dónde veo los resultados?', respuesta: 'En Menú > Resultados.' },
@@ -770,7 +770,7 @@ export const FICHA_RESUMEN: { concepto: string; detalle: string }[] = [
   { concepto: 'Cambios al ticket', detalle: 'No se permiten' },
   { concepto: '1 o 2 partidos suspendidos', detalle: 'Se anulan; el mínimo baja 1 o 2' },
   { concepto: '3 o más partidos suspendidos', detalle: 'Se cancela la edición y se devuelve el dinero' },
-  { concepto: 'Pago del premio', detalle: 'Automático, en no más de 24 horas, en el saldo de la plataforma' },
+  { concepto: 'Pago del premio', detalle: 'Pago inmediato y automático al saldo de su plataforma aliada' },
   { concepto: 'Reclamos de premio', detalle: 'No existen; el pago es automático' },
   { concepto: 'Edad mínima', detalle: '18 años' },
   { concepto: 'Contacto', detalle: 'contacto@ligakiniela.com.ve, formulario web y @LigaKiniela' },
