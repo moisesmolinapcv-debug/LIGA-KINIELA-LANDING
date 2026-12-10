@@ -81,7 +81,7 @@ export async function uploadMediaFile(
     const uniquePath = `${Date.now()}_${cleanFileName}`;
 
     const { data, error } = await supabase.storage.from(bucketName).upload(uniquePath, file, {
-      cacheControl: '3600',
+      cacheControl: '31536000',
       upsert: false,
       contentType: file.type,
     });

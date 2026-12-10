@@ -4,7 +4,7 @@ export function canOptimize(url: string | null | undefined): url is string {
   if (!url || !/^https:\/\//i.test(url)) return false;
   try {
     const h = new URL(url).hostname;
-    return h.endsWith('.supabase.co') || h === 'ligakiniela.com' || h === 'images.unsplash.com';
+    return h.endsWith('.supabase.co') || h === 'ligakiniela.com';
   } catch {
     return false;
   }

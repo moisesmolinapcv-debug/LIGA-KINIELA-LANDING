@@ -42,7 +42,6 @@ export function Crest({ team, size = 36 }: { team: KinielaTeam; size?: number })
       alt=""
       width={size}
       height={size}
-      sizes={`${size}px`}
       quality={80}
       loading="lazy"
       unoptimized={!canOptimize(team.logoUrl) || rawFallback}
