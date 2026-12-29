@@ -14,9 +14,23 @@ export const runtime = 'nodejs';
 export const dynamic = 'force-dynamic';
 
 const SOURCE_URL = 'https://ligakiniela.com/get-active-kinielas';
+const DEFAULT_USER_AGENT = 'LigaKiniela-Web/1.0';
 const FETCH_TIMEOUT_MS = 8_000;
 const BASE_TTL_MS = 60_000;
 const MANUAL_TTL_MS = 20_000;
+
+function buildUpstreamHeaders(): Record<string, string> {
+  const userAgent = process.env.KINIELA_API_USER_AGENT?.trim() || DEFAULT_USER_AGENT;
+  const secret = process.env.KINIELA_API_SECRET?.trim();
+  const headers: Record<string, string> = {
+    Accept: 'application/json',
+    'User-Agent': userAgent,
+  };
+  if (secret) {
+    headers['X-Kiniela-Key'] = secret;
+  }
+  return headers;
+}
 
 // Estado de módulo: vive mientras la instancia serverless esté caliente.
 let lastGood: { kinielas: Kiniela[]; fetchedAt: number } | null = null;
@@ -31,9 +45,14 @@ async function fetchBase(now: Date): Promise<{ kinielas: Kiniela[]; fetchedAt: n
     const res = await fetch(SOURCE_URL, {
       cache: 'no-store',
       signal: ctrl.signal,
-      headers: { Accept: 'application/json' },
+      headers: buildUpstreamHeaders(),
     });
-    if (!res.ok) throw new Error(`Origen respondió ${res.status}`);
+    if (!res.ok) {
+      const cfMitigated = res.headers.get('cf-mitigated');
+      const cfRay = res.headers.get('cf-ray');
+      const extra = cfMitigated ? ` (Cloudflare ${cfMitigated}${cfRay ? `, ray ${cfRay}` : ''})` : '';
+      throw new Error(`Origen respondió ${res.status}${extra}`);
+    }
     const kinielas = normalizePools(await res.json(), now);
     lastGood = { kinielas, fetchedAt: now.getTime() };
     return lastGood;
